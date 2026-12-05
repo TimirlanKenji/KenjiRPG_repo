@@ -1,3 +1,0 @@
-Loop Infomation
-StartTime=0.000000	EndTime=120.001000
-StartPcmOffset=0	EndPcmOffset=5760048
