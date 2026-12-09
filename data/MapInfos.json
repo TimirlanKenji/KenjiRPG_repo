@@ -2,9 +2,10 @@
 null,
 {"id":1,"expanded":true,"name":"Neuro-Pharmacy2077","order":1,"parentId":0,"scrollX":811,"scrollY":462.5,"quick":false},
 {"id":2,"expanded":false,"name":"Инспекция","order":5,"parentId":1,"scrollX":0,"scrollY":0,"quick":false},
-{"id":3,"expanded":false,"name":"Трущобы","order":2,"parentId":1,"scrollX":819,"scrollY":881.5,"quick":false},
+{"id":3,"expanded":false,"name":"Трущобы","order":2,"parentId":1,"scrollX":1081.3333333333333,"scrollY":711.3333333333334,"quick":false},
 {"id":4,"expanded":false,"name":"Лабораторный класс","order":3,"parentId":1,"scrollX":0,"scrollY":0,"quick":false},
-{"id":5,"expanded":false,"name":"Магазин оружия (НФ)","order":4,"parentId":1,"scrollX":0,"scrollY":0,"quick":false},
+{"id":5,"expanded":false,"name":"Магазин оружия (НФ)","order":4,"parentId":1,"scrollX":1081.3333333333333,"scrollY":616.6666666666666,"quick":false},
 {"id":6,"expanded":false,"name":"Заставка","order":6,"parentId":1,"scrollX":0,"scrollY":0,"quick":false},
-{"id":7,"expanded":false,"name":"Класс в школе","order":7,"parentId":1,"scrollX":589.8181818181819,"scrollY":336.3636363636364,"quick":false}
+{"id":7,"expanded":false,"name":"Класс в школе","order":7,"parentId":1,"scrollX":589.8181818181819,"scrollY":336.3636363636364,"quick":false},
+{"id":8,"expanded":false,"name":"Церковь","order":8,"parentId":1,"scrollX":0,"scrollY":0,"quick":false}
 ]
